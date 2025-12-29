@@ -1,0 +1,196 @@
+{
+  "name": "sisif-mcp-server",
+  "displayName": "Sisif AI Video Generator",
+  "description": "Generate AI videos from text prompts using the Sisif AI API. Seamlessly integrate video generation into Claude Desktop and other MCP clients.",
+  "longDescription": "The Sisif MCP Server provides comprehensive video generation capabilities through the Model Context Protocol. Users can create AI-generated videos from text descriptions, monitor generation progress, manage their video library, and check API health status. Features include smart retry logic, rich formatting with emojis, type-safe operations, and support for multiple resolutions and durations.",
+  "author": "Sisif AI",
+  "maintainer": "Sisif AI <hello@sisif.ai>",
+  "version": "0.1.0",
+  "homepage": "https://sisif.ai",
+  "repository": "https://github.com/sisif-ai/mcp-server",
+  "documentation": "https://github.com/sisif-ai/mcp-server#readme",
+  "license": "MIT",
+  "installation": {
+    "pip": "sisif-mcp-server",
+    "requirements": {
+      "python": ">=3.8"
+    }
+  },
+  "configuration": {
+    "command": "sisif-mcp-server",
+    "environment": {
+      "SISIF_API_KEY": {
+        "description": "Your Sisif AI API key (get it from https://sisif.ai/users/api-keys/)",
+        "required": true,
+        "secret": true,
+        "example": "sk_live_abcd1234..."
+      },
+      "SISIF_API_URL": {
+        "description": "Base URL for the Sisif API",
+        "required": false,
+        "default": "https://sisif.ai/api"
+      },
+      "SISIF_TIMEOUT": {
+        "description": "Request timeout in seconds",
+        "required": false,
+        "default": "30"
+      },
+      "SISIF_MAX_RETRIES": {
+        "description": "Maximum number of retries for failed requests",
+        "required": false,
+        "default": "3"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "generate_video",
+      "description": "Generate an AI video from a text prompt",
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "description": "Text description of the video content",
+          "required": true,
+          "maxLength": 1000
+        },
+        "duration": {
+          "type": "integer",
+          "description": "Video duration in seconds (5-60)",
+          "required": false,
+          "minimum": 5,
+          "maximum": 60,
+          "default": 5
+        },
+        "resolution": {
+          "type": "string",
+          "description": "Video resolution",
+          "required": false,
+          "enum": ["low", "medium", "high"],
+          "default": "low"
+        }
+      }
+    },
+    {
+      "name": "check_video_status",
+      "description": "Check the generation status and progress of a video",
+      "parameters": {
+        "video_id": {
+          "type": "integer",
+          "description": "The ID of the video to check",
+          "required": true
+        }
+      }
+    },
+    {
+      "name": "get_video_details",
+      "description": "Get detailed information about a specific video",
+      "parameters": {
+        "video_id": {
+          "type": "integer",
+          "description": "The ID of the video",
+          "required": true
+        }
+      }
+    },
+    {
+      "name": "list_videos",
+      "description": "List all videos for the authenticated user",
+      "parameters": {
+        "limit": {
+          "type": "integer",
+          "description": "Maximum number of videos to return",
+          "required": false,
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "offset": {
+          "type": "integer",
+          "description": "Number of videos to skip for pagination",
+          "required": false,
+          "minimum": 0,
+          "default": 0
+        }
+      }
+    },
+    {
+      "name": "get_api_health",
+      "description": "Check the health status of the Sisif AI API",
+      "parameters": {}
+    }
+  ],
+  "capabilities": [
+    "video-generation",
+    "content-creation",
+    "api-integration",
+    "multimedia",
+    "ai-tools"
+  ],
+  "tags": [
+    "ai",
+    "video",
+    "generation",
+    "multimedia",
+    "content",
+    "creativity",
+    "anthropic",
+    "claude"
+  ],
+  "categories": [
+    "Content Creation",
+    "AI Tools",
+    "Multimedia",
+    "Creative Tools"
+  ],
+  "pricing": {
+    "model": "credit-based",
+    "description": "Pay per video generated. Free tier includes 15 credits.",
+    "tiers": [
+      {
+        "name": "Free",
+        "price": 0,
+        "credits": 15,
+        "description": "Perfect for testing and small projects"
+      },
+      {
+        "name": "Pro",
+        "price": 29,
+        "credits": 300,
+        "description": "For regular video creation needs"
+      },
+      {
+        "name": "Business",
+        "price": 99,
+        "credits": 1000,
+        "description": "For teams and high-volume usage"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Generate a nature video",
+      "description": "Create a short video of a peaceful forest scene",
+      "query": "Generate a 10-second video of 'A peaceful forest with sunlight filtering through tall trees, birds singing, and a gentle breeze' in medium resolution"
+    },
+    {
+      "title": "Check video progress",
+      "description": "Monitor the status of a video being generated",
+      "query": "What's the status of video 12345?"
+    },
+    {
+      "title": "List recent videos",
+      "description": "View your recently created videos",
+      "query": "Show me my last 5 videos"
+    }
+  ],
+  "support": {
+    "email": "hello@sisif.ai",
+    "github": "https://github.com/sisif-ai/mcp-server/issues",
+    "documentation": "https://github.com/sisif-ai/mcp-server#readme",
+    "community": "https://discord.gg/sisif-ai"
+  },
+  "screenshots": [],
+  "featured": false,
+  "verified": false,
+  "lastUpdated": "2024-06-10T00:00:00Z"
+}

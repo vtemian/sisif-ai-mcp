@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+sisif_mcp_server/__init__.py
+sisif_mcp_server/client.py
+sisif_mcp_server/server.py
+sisif_mcp_server.egg-info/PKG-INFO
+sisif_mcp_server.egg-info/SOURCES.txt
+sisif_mcp_server.egg-info/dependency_links.txt
+sisif_mcp_server.egg-info/entry_points.txt
+sisif_mcp_server.egg-info/requires.txt
+sisif_mcp_server.egg-info/top_level.txt
+tests/test_client.py
+tests/test_server.py

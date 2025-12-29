@@ -1,0 +1,16 @@
+include README.md
+include USAGE.md  
+include LICENSE
+include CHANGELOG.md
+include pyproject.toml
+include pytest.ini
+include Makefile
+include .env.example
+include config.json
+recursive-include sisif_mcp_server *.py
+recursive-include tests *.py
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .pytest_cache
+global-exclude .coverage
+global-exclude htmlcov

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sisif": {
+      "command": "sisif-mcp-server",
+      "env": {
+        "SISIF_API_KEY": "your-api-key-here",
+        "SISIF_API_URL": "https://sisif.ai/api"
+      }
+    }
+  }
+}

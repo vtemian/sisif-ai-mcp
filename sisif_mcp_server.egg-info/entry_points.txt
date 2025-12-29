@@ -1,0 +1,2 @@
+[console_scripts]
+sisif-mcp-server = sisif_mcp_server.server:main

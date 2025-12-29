@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisif-mcp-server"
+version = "0.1.0"
+description = "MCP server for Sisif AI Video Generation API - Generate AI videos through Claude and other MCP clients"
+authors = [{name = "Sisif AI", email = "hello@sisif.ai"}]
+maintainers = [{name = "Sisif AI", email = "hello@sisif.ai"}]
+license = {text = "MIT"}
+readme = "README.md"
+homepage = "https://sisif.ai"
+repository = "https://github.com/sisif-ai/mcp-server"
+documentation = "https://github.com/sisif-ai/mcp-server#readme"
+keywords = ["mcp", "ai", "video", "generation", "claude", "anthropic", "sisif"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.8"
+
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=24.0.0",
+    "mypy>=1.8.0",
+]
+
+[project.scripts]
+sisif-mcp-server = "sisif_mcp_server.server:main"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0", 
+    "black>=24.0.0",
+    "mypy>=1.8.0",
+]
+
+[tool.mypy]
+python_version = "3.8"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
