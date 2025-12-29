@@ -11,8 +11,8 @@ maintainers = [{name = "Sisif AI", email = "hello@sisif.ai"}]
 license = {text = "MIT"}
 readme = "README.md"
 homepage = "https://sisif.ai"
-repository = "https://github.com/sisif-ai/mcp-server"
-documentation = "https://github.com/sisif-ai/mcp-server#readme"
+repository = "https://github.com/vtemian/sisif-ai-mcp"
+documentation = "https://github.com/vtemian/sisif-ai-mcp#readme"
 keywords = ["mcp", "ai", "video", "generation", "claude", "anthropic", "sisif"]
 classifiers = [
     "Development Status :: 4 - Beta",

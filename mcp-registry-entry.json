@@ -7,8 +7,8 @@
   "maintainer": "Sisif AI <hello@sisif.ai>",
   "version": "0.1.0",
   "homepage": "https://sisif.ai",
-  "repository": "https://github.com/sisif-ai/mcp-server",
-  "documentation": "https://github.com/sisif-ai/mcp-server#readme",
+  "repository": "https://github.com/vtemian/sisif-ai-mcp",
+  "documentation": "https://github.com/vtemian/sisif-ai-mcp#readme",
   "license": "MIT",
   "installation": {
     "pip": "sisif-mcp-server",
@@ -185,8 +185,8 @@
   ],
   "support": {
     "email": "hello@sisif.ai",
-    "github": "https://github.com/sisif-ai/mcp-server/issues",
-    "documentation": "https://github.com/sisif-ai/mcp-server#readme",
+    "github": "https://github.com/vtemian/sisif-ai-mcp/issues",
+    "documentation": "https://github.com/vtemian/sisif-ai-mcp#readme",
     "community": "https://discord.gg/sisif-ai"
   },
   "screenshots": [],

@@ -3,7 +3,7 @@
 [![PyPI version](https://badge.fury.io/py/sisif-mcp-server.svg)](https://badge.fury.io/py/sisif-mcp-server)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/sisif-ai/mcp-server/workflows/CI/badge.svg)](https://github.com/sisif-ai/mcp-server/actions)
+[![CI](https://github.com/vtemian/sisif-ai-mcp/workflows/CI/badge.svg)](https://github.com/vtemian/sisif-ai-mcp/actions)
 
 A Model Context Protocol (MCP) server that provides tools for generating AI videos using the [Sisif AI Video API](https://sisif.ai). Seamlessly integrate AI video generation into Claude Desktop, IDEs, and other MCP-compatible clients.
 
@@ -181,7 +181,7 @@ For complete API documentation, visit: https://sisif.ai/api/
 ### Setup Development Environment
 
 ```bash
-git clone https://github.com/sisif-ai/mcp-server.git
+git clone https://github.com/vtemian/sisif-ai-mcp.git
 cd mcp-server
 pip install -e ".[dev]"
 ```
@@ -229,7 +229,7 @@ See [CHANGELOG.md](CHANGELOG.md) for a list of changes and versions.
 For support and questions:
 
 - **Email**: hello@sisif.ai
-- **GitHub Issues**: [Create an issue](https://github.com/sisif-ai/mcp-server/issues)
+- **GitHub Issues**: [Create an issue](https://github.com/vtemian/sisif-ai-mcp/issues)
 - **Documentation**: [Sisif API Docs](https://sisif.ai/api/)
 - **Community**: [Join our Discord](https://discord.gg/sisif-ai)
 
